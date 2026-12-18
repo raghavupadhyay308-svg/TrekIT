@@ -2,7 +2,7 @@
 
 **Capture the climb. Keep the memory. Share the journey.**
 
-TrekIT is an iOS app that helps trekkers plan a trek, record it on the trail (even with no network), and turn it into memories they can proudly share on social media.
+TrekIt is an iOS app that helps trekkers plan a trek, record it on the trail (even with no network), and turn it into memories they can proudly share on social media.
 
 Built in **SwiftUI** by **Team D** as Swift student developers at the **iOS Development Center, Graphic Era Deemed University (GEU), Dehradun**.
 
